@@ -1,4 +1,3 @@
-[![MCP Scorecard: 74/100](https://img.shields.io/badge/proofof.ai-74%2F100-5b21b6)](https://proofof.ai/scorecard/meok-omnibus-tracker-mcp.html)
 
 # Meok Omnibus Tracker MCP
 
@@ -7,7 +6,6 @@
 [![License](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![PyPI](https://img.shields.io/badge/PyPI-Install-3775a9)](https://pypi.org/project/meok_omnibus_tracker_mcp/)
 [![PyPI](https://img.shields.io/pypi/v/meok-omnibus-tracker-mcp)](https://pypi.org/project/meok-omnibus-tracker-mcp/) [![Python](https://img.shields.io/pypi/pyversions/meok-omnibus-tracker-mcp)](https://pypi.org/project/meok-omnibus-tracker-mcp/)
-
 
 **The live source of truth for the EU AI Act Digital Omnibus delay.**
 
@@ -116,8 +114,6 @@ Free tier: 10 calls/day per MCP. Pro tier (£79/mo): unlimited + cryptographical
 
 → Full catalogue: [councilof.ai/catalogue](https://councilof.ai/catalogue)
 → MEOK AI Labs: [meok.ai](https://meok.ai)
-
-
 
 ## Configuration
 
