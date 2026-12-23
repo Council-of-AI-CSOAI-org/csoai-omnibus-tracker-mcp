@@ -11,7 +11,7 @@ keywords = ["mcp", "model-context-protocol", "mcp-server", "claude", "anthropic"
 readme = "README.md"
 license = {text = "Apache-2.0"}
 authors = [{name = "MEOK AI Labs", email = "hello@meok.ai"}]
-urls = {Homepage = "https://csoai.org", Repository = "https://github.com/CSOAI-ORG/meok-omnibus-tracker-mcp"}
+urls = {Homepage = "https://csoai.org", Repository = "https://github.com/Council-of-AI-CSOAI-org/csoai-omnibus-tracker-mcp"}
 classifiers = [
     "License :: OSI Approved :: Apache Software License",
     "Programming Language :: Python :: 3",
